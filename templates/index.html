@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<small>ОСЕТИЯ • ВИКТОРИНА</small>
+<h1>Путь к вершине</h1>
+<p>Ответь верно 10 раз, чтобы подняться на вершину. Каждый верный ответ приносит 10 баллов. Третья ошибка завершает поход.</p>
+{% if session.player %}
+<p>Баллы при входе — {{ session.player.points }}.</p>
+{% else %}
+<p>{{ session.warning or 'В гостевом режиме результат не отправляется на портал.' }}</p>
+{% if session.sid %}<p><a href="/login">Войти через Рудзынг</a></p>{% endif %}
+{% endif %}
+<form method="post" action="/play"><button>Начать подъём →</button></form>
+{% endblock %}

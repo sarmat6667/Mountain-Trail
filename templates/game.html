@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<header><b>Шаг {{ g.step }} / 10</b><span>{{ g.step * 10 }} баллов</span><strong>{{ '♥ ' * g.lives }}</strong></header>
+<p role="status">{{ g.message }}</p>
+<small>ВОПРОС {{ g.number + 1 }}</small>
+<h2>{{ question }}</h2>
+<form class="grid" method="post" action="/answer">
+  <input type="hidden" name="key" value="{{ session.key }}">
+  <input type="hidden" name="number" value="{{ g.number }}">
+  {% for option in options %}
+  <button name="choice" value="{{ option }}">{{ option }}</button>
+  {% endfor %}
+</form>
+{% endblock %}

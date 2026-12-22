@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Горная тропа</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<main>
+<header><b>▲ &nbsp; ГОРНАЯ ТРОПА</b><span>{{ session.player.name if session.player else 'Гость' }}</span></header>
+{% if g.step is defined %}
+<div class="trail">
+  <span>Подножие</span><span>Вершина ▲</span>
+  <progress max="10" value="{{ g.step }}">{{ g.step }} из 10</progress>
+</div>
+{% endif %}
+<section>{% block content %}{% endblock %}</section>
+</main>
+</body>
+</html>

@@ -1,0 +1,21 @@
+* {box-sizing:border-box}
+body {margin:0; background:#e9efe9; color:#143c3f; font:17px/1.5 system-ui,sans-serif}
+main {max-width:620px; margin:4vh auto; background:#fffdf6; border-radius:24px; overflow:hidden; box-shadow:0 12px 55px #183a341a}
+header {display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap}
+main>header {padding:17px 5%; background:#d6ebe6; font-size:15px}
+.trail {padding:12px 5%; background:#d6ebe6; font-size:14px}
+.trail span+span {float:right}
+progress {width:100%; accent-color:#16685a}
+section {padding:5%}
+h1,h2 {line-height:1.2; margin:10px 0 20px}
+small {letter-spacing:2px; font-weight:bold; color:#37726a}
+strong {color:#b43e30; font-size:21px}
+p {color:#43605c}
+button,input {font:inherit; width:100%; padding:14px; border-radius:13px; border:1px solid #aac8be}
+input {display:block; margin:5px 0 18px}
+button {background:#15584e; color:white; cursor:pointer; font-weight:600}
+.grid {display:grid; grid-template-columns:1fr 1fr; gap:12px}
+.grid button {background:#edf5ee; color:#143c3f}
+button:hover,.grid button:hover {background:#ffcb77; color:#143c3f}
+a {color:#126253}
+@media(max-width:620px){main{margin:0; border-radius:0} .grid{grid-template-columns:1fr; gap:8px} button{padding:10px} h2{font-size:21px}}

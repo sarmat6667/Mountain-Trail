@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<small>ИТОГ ПОХОДА</small>
+<h1>{{ 'Вершина взята!' if g.step == 10 else 'Жизни закончились' }}</h1>
+<p>{{ g.message }}</p>
+<h2>{{ g.score }} из 100 баллов</h2>
+<p>Пройдено ступеней — {{ g.step }} из 10. {{ g.status }}</p>
+<form action="/play" method="post"><button>Ещё один поход</button></form>
+<p><a href="/">В меню</a></p>
+{% endblock %}
